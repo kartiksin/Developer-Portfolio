@@ -1,0 +1,15 @@
+CAPTURE REQUIRED ON YOUR COMPUTER
+
+Run these commands from the repository root in Ubuntu/WSL to replace this instruction file with real output:
+
+{
+  ls -la ~
+  echo
+  ps aux | head -10
+  echo
+  df -h
+  echo
+  free -h
+} > Linux/commands_output.txt
+
+Do not submit this instruction text as command output.

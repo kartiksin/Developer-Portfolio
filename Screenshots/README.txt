@@ -1,0 +1,1 @@
+Place genuine screenshots captured from your own computer and accounts here. Required names: backup_demo.png, github_profile.png, linkedin_profile.png. Recommended: linux_commands.png, sysinfo_demo.png, api_github.png, api_jsonplaceholder.png, git_history.png, portfolio_website.png. No screenshots are fabricated in this starter package.\n

@@ -1,0 +1,1 @@
+Run `./ShellScripts/sysinfo.sh > ShellScripts/sysinfo_output.txt` in Ubuntu/WSL to generate genuine output from your computer.\n
