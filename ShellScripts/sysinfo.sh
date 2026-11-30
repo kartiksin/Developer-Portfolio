@@ -1,6 +1,7 @@
+
 #!/usr/bin/env bash
 # Author: Kartik Singh | Roll No: 2601730395
-# Purpose: Print a concise system information report.
+# Purpose: Display system information using Windows PowerShell.
 
 set -o pipefail
 
@@ -13,25 +14,29 @@ echo "=================================================="
 
 echo
 echo "CPU INFORMATION:"
-if command -v lscpu >/dev/null 2>&1; then
-    lscpu | awk -F: '/Model name/ {gsub(/^[ \t]+/, "", $2); print "Model: " $2; found=1}
-                  /^CPU\(s\)/ {gsub(/^[ \t]+/, "", $2); print "Logical CPUs: " $2}
-                  END {if (!found) print "CPU model: unavailable"}'
-else
-    echo "lscpu is not installed."
-fi
+powershell.exe -NoProfile -Command '
+$cpu = Get-CimInstance Win32_Processor
+"Model: " + $cpu.Name.Trim()
+"Logical CPUs: " + $cpu.NumberOfLogicalProcessors
+'
 
 echo
 echo "MEMORY INFORMATION:"
-if command -v free >/dev/null 2>&1; then
-    free -h | awk 'NR==2 {print "Total memory: " $2 "\nUsed memory: " $3 "\nAvailable memory: " $7}'
-else
-    echo "free command is not available."
-fi
+powershell.exe -NoProfile -Command '
+$os = Get-CimInstance Win32_OperatingSystem
+$total = [math]::Round($os.TotalVisibleMemorySize / 1MB, 2)
+$free = [math]::Round($os.FreePhysicalMemory / 1MB, 2)
+$used = [math]::Round($total - $free, 2)
+"Total memory: $total GB"
+"Used memory: $used GB"
+"Available memory: $free GB"
+'
 
 echo
 echo "TOP 3 PROCESSES BY CPU USAGE:"
-ps -eo pid,comm,%cpu --sort=-%cpu | head -4
+powershell.exe -NoProfile -Command '
+Get-Process | Sort-Object CPU -Descending | Select-Object -First 3 Name, Id, CPU | Format-Table -AutoSize
+'
 
 echo
 echo "Report generated successfully."

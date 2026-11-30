@@ -1,15 +1,67 @@
-CAPTURE REQUIRED ON YOUR COMPUTER
+LINUX COMMANDS DEMONSTRATION
+Student: Kartik Singh
+Roll No: 2601730395
+Environment: Git Bash on Windows
 
-Run these commands from the repository root in Ubuntu/WSL to replace this instruction file with real output:
+1. HOME DIRECTORY FILES
+total 28275
+drwxr-xr-x 1 Almondz 197121        0 Dec  1 03:28 ./
+drwxr-xr-x 1 Almondz 197121        0 Jul  1 15:39 ../
+drwxr-xr-x 1 Almondz 197121        0 Nov 28 22:41 .copilot/
+-rw-r--r-- 1 Almondz 197121       62 Nov 29 13:55 .gitconfig
+-rw-r--r-- 1 Almondz 197121       26 Nov 29 14:19 .lesshst
+drwxr-xr-x 1 Almondz 197121        0 Nov 24 00:05 .local/
+drwxr-xr-x 1 Almondz 197121        0 Jul  1 15:23 .ms-ad/
+drwxr-xr-x 1 Almondz 197121        0 Nov 28 20:29 .streamlit/
+drwxr-xr-x 1 Almondz 197121        0 Nov 28 23:59 .vscode/
+drwxr-xr-x 1 Almondz 197121        0 Sep 12 15:54 .vscode-shared/
+drwxr-xr-x 1 Almondz 197121        0 Jul  1 22:15 AppData/
+lrwxrwxrwx 1 Almondz 197121       32 Jul  1 22:15 Application Data -> /c/Users/Almondz/AppData/Roaming/
+drwxr-xr-x 1 Almondz 197121        0 Jul  1 22:15 Contacts/
+lrwxrwxrwx 1 Almondz 197121       60 Jul  1 22:15 Cookies -> /c/Users/Almondz/AppData/Local/Microsoft/Windows/INetCookies/
+drwxr-xr-x 1 Almondz 197121        0 Dec  1 02:30 Desktop/
+drwxr-xr-x 1 Almondz 197121        0 Dec  1 03:28 DeveloperPortfolio_Backups/
+drwxr-xr-x 1 Almondz 197121        0 Oct  8 11:56 Documents/
+drwxr-xr-x 1 Almondz 197121        0 Dec  1 02:46 Downloads/
+drwxr-xr-x 1 Almondz 197121        0 Jul  1 22:15 Favorites/
+drwxr-xr-x 1 Almondz 197121        0 Jul  1 22:15 Links/
+lrwxrwxrwx 1 Almondz 197121       30 Jul  1 22:15 Local Settings -> /c/Users/Almondz/AppData/Local/
+drwxr-xr-x 1 Almondz 197121        0 Jul  1 22:15 Music/
+lrwxrwxrwx 1 Almondz 197121       26 Jul  1 22:15 My Documents -> /c/Users/Almondz/Documents/
+-rw-r--r-- 1 Almondz 197121 18874368 Dec  1 03:02 NTUSER.DAT
+-rw-r--r-- 1 Almondz 197121    73728 Oct  6 11:12 NTUSER.DAT{032dacbe-756c-11f1-9f45-50bbb500d643}.TM.blf
+-rw-r--r-- 1 Almondz 197121     4096 Dec  1 03:02 NTUSER.DAT{032dacbe-756c-11f1-9f45-50bbb500d643}.TM.blf.cnpf
+-rw-r--r-- 1 Almondz 197121   561152 Oct  6 11:12 NTUSER.DAT{032dacbe-756c-11f1-9f45-50bbb500d643}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 Almondz 197121     4096 Dec  1 03:02 NTUSER.DAT{032dacbe-756c-11f1-9f45-50bbb500d643}.TMContainer00000000000000000001.regtrans-ms.cnpf
+-rw-r--r-- 1 Almondz 197121   561152 Oct  6 11:12 NTUSER.DAT{032dacbe-756c-11f1-9f45-50bbb500d643}.TMContainer00000000000000000002.regtrans-ms
+-rw-r--r-- 1 Almondz 197121     4096 Dec  1 03:02 NTUSER.DAT{032dacbe-756c-11f1-9f45-50bbb500d643}.TMContainer00000000000000000002.regtrans-ms.cnpf
+lrwxrwxrwx 1 Almondz 197121       68 Jul  1 22:15 NetHood -> /c/Users/Almondz/AppData/Roaming/Microsoft/Windows/Network Shortcuts/
+drwxr-xr-x 1 Almondz 197121        0 Jul  1 22:17 OneDrive/
+drwxr-xr-x 1 Almondz 197121        0 Jul  1 19:16 Pictures/
+lrwxrwxrwx 1 Almondz 197121       68 Jul  1 22:15 PrintHood -> /c/Users/Almondz/AppData/Roaming/Microsoft/Windows/Printer Shortcuts/
+lrwxrwxrwx 1 Almondz 197121       57 Jul  1 22:15 Recent -> /c/Users/Almondz/AppData/Roaming/Microsoft/Windows/Recent/
+drwxr-xr-x 1 Almondz 197121        0 Jul  1 22:15 Saved Games/
+drwxr-xr-x 1 Almondz 197121        0 Nov 30 11:56 ScStore/
+drwxr-xr-x 1 Almondz 197121        0 Jul  1 15:22 Searches/
+lrwxrwxrwx 1 Almondz 197121       57 Jul  1 22:15 SendTo -> /c/Users/Almondz/AppData/Roaming/Microsoft/Windows/SendTo/
+lrwxrwxrwx 1 Almondz 197121       61 Jul  1 22:15 Start Menu -> /c/Users/Almondz/AppData/Roaming/Microsoft/Windows/Start Menu/
+lrwxrwxrwx 1 Almondz 197121       60 Jul  1 22:15 Templates -> /c/Users/Almondz/AppData/Roaming/Microsoft/Windows/Templates/
+drwxr-xr-x 1 Almondz 197121        0 Jul  7 16:59 Videos/
+-rw-r--r-- 1 Almondz 197121  4325376 Jul  1 22:15 ntuser.dat.LOG1
+-rw-r--r-- 1 Almondz 197121  4325376 Jul  1 22:15 ntuser.dat.LOG2
+-rw-r--r-- 1 Almondz 197121       20 Jul  1 22:15 ntuser.ini
 
-{
-  ls -la ~
-  echo
-  ps aux | head -10
-  echo
-  df -h
-  echo
-  free -h
-} > Linux/commands_output.txt
+2. RUNNING PROCESSES
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+     1223    1076    1223      17304  pty0      197609 03:32:06 /usr/bin/ps
+     1075       1    1075       4684  ?         197609 03:09:24 /usr/bin/mintty
+     1076    1075    1076       8976  pty0      197609 03:09:24 /usr/bin/bash
 
-Do not submit this instruction text as command output.
+3. DISK SPACE
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  276G  114G  162G  42% /
+D:                    200G  126G   75G  63% /d
+
+4. MEMORY INFORMATION (Windows PowerShell)
+Total RAM (GB): 7.72
+Free RAM (GB): 1.95

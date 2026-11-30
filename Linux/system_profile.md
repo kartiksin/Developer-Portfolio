@@ -1,43 +1,41 @@
+
 # System Profile
 
 **Student:** Kartik Singh  
-**Roll number:** 2601730395  
+**Roll Number:** 2601730395  
 **Programme:** B.Tech — CSE (Artificial Intelligence and Machine Learning)  
 **University:** K.R. Mangalam University  
-**Batch:** 2025–2029
+**Batch:** 2025–2029  
 
-> **Important:** Fill the specification column using the output from your own Ubuntu/WSL computer. Do not copy another computer's specifications.
+## Hardware and Operating System
 
-## Hardware and operating system
-
-| Component | Specification (fill with your actual output) |
+| Component | Specification |
 |---|---|
-| CPU model name | `[Run: lscpu]` |
-| Number of CPU cores | `[Run: lscpu; check CPU(s) and Core(s) per socket]` |
-| Total RAM | `[Run: free -h]` |
-| Available RAM | `[Run: free -h; use the available column]` |
-| Primary storage size | `[Run: lsblk]` |
-| Primary storage type (SSD/HDD) | `[Check the device and its rotational flag; see guide below]` |
-| Operating system | `[Run: cat /etc/os-release]` |
-| Kernel version | `[Run: uname -r]` |
+| Processor | 13th Gen Intel Core i3-1315U |
+| CPU cores | 6 |
+| Logical processors | 8 |
+| Total RAM | 7.72 GB |
+| Available RAM | 1.95 GB (at time of measurement) |
+| Primary storage | 476.94 GB |
+| Storage type | SSD |
+| Operating system | Windows 11 Pro |
+| Windows version | 10.0.26300 |
 
-### Commands used
+**Environment:** Git Bash on Windows. Ubuntu/WSL is not installed.
+
+## Commands Used
 
 ```bash
-lscpu
-free -h
-lsblk -o NAME,SIZE,TYPE,ROTA,MODEL
-cat /etc/os-release
-uname -a
+ls -la
+ps
+df -h
 ```
 
-For `lsblk`, `ROTA=0` generally indicates non-rotational storage (SSD); `ROTA=1` indicates rotational storage (HDD). In a virtual machine or WSL, the reported device may not reliably reveal the physical drive type. If so, write “Not exposed by WSL” rather than guessing.
+Windows system information was collected using PowerShell.
 
 ## Binary Number Representation
 
-### Decimal 75 to binary
-
-Repeated division by 2:
+### Decimal 75 to Binary
 
 | Division | Quotient | Remainder |
 |---|---:|---:|
@@ -49,26 +47,23 @@ Repeated division by 2:
 | 2 ÷ 2 | 1 | 0 |
 | 1 ÷ 2 | 0 | 1 |
 
-Read the remainders from bottom to top:
-
 **75₁₀ = 1001011₂**
 
-### Binary 110101 to decimal
-
-Use positional weights from right to left, starting at power 0:
+### Binary 110101 to Decimal
 
 ```text
 110101₂
-= (1 × 2⁵) + (1 × 2⁴) + (0 × 2³)
-  + (1 × 2²) + (0 × 2¹) + (1 × 2⁰)
 = 32 + 16 + 0 + 4 + 0 + 1
 = 53₁₀
 ```
 
-### Why computers use binary
+### Why Computers Use Binary
 
-Computers use binary because digital electronic circuits can reliably represent two distinct states, commonly interpreted as 0 and 1.
+Computers use binary because digital electronic circuits can reliably represent two states, commonly interpreted as 0 and 1.
 
 ## Evidence
 
-Add your genuine terminal screenshot to `Screenshots/linux_commands.png` and reference it here after capturing it.
+- Linux command demonstration: `screenshoot/linux_commands_1.png`
+- Linux command demonstration: `screenshoot/linux_commands_2.png`
+- System information report: `screenshoot/sysinfo_demo.png`
+- Backup demonstration: `screenshoot/backup_demo.png`

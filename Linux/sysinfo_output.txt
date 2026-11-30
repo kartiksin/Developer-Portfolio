@@ -1,0 +1,27 @@
+==================================================
+ SYSTEM INFORMATION REPORT
+ Name: Kartik Singh
+ Roll No: 2601730395
+ Date: 2026-12-01 03:47:41 IST
+==================================================
+
+CPU INFORMATION:
+Model: 13th Gen Intel(R) Core(TM) i3-1315U
+Logical CPUs: 8
+
+MEMORY INFORMATION:
+Total memory: 7.72 GB
+Used memory: 5.84 GB
+Available memory: 1.88 GB
+
+TOP 3 PROCESSES BY CPU USAGE:
+
+Name     Id        CPU
+----     --        ---
+chrome 1964 426.359375
+chrome 9660 147.578125
+chrome 9780     103.75
+
+
+
+Report generated successfully.
